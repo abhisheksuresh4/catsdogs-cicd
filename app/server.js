@@ -23,7 +23,7 @@ function page() {
 </style></head>
 <body>
  <h1>&#128049; ${APP_TITLE} &#128054;</h1>
- <p>Vote for your favourite pet</p>
+ <p>Vote for your favourite pet - now deployed automatically by the CI/CD pipeline</p>
  <div class="card"><h2>Cats</h2><p style="font-size:28px">${votes.cats}</p>
    <form method="POST" action="/vote/cats"><button>Vote Cats</button></form></div>
  <div class="card"><h2>Dogs</h2><p style="font-size:28px">${votes.dogs}</p>
